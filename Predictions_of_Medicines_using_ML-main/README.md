@@ -1,0 +1,106 @@
+﻿# Predictions_of_Medicines_using_ML
+Overview
+
+This project implements a machine learning system to analyze behavioral, demographic, and psychological attributes in order to predict drug consumption patterns. Multiple ML and deep learning models are applied to identify correlations between personality traits and substance usage behavior.
+
+The system integrates data preprocessing, model training, evaluation, and a simple prediction interface for analyzing consumption risk.
+
+Tech Stack
+Programming Language
+Python
+Data Processing & Analysis
+Pandas
+NumPy
+Machine Learning
+Scikit-learn
+Deep Learning
+TensorFlow
+Keras
+Data Visualization
+Matplotlib
+Seaborn
+Backend
+Flask / FastAPI (Python API for model inference)
+Frontend
+HTML
+CSS
+JavaScript
+Bootstrap
+Development Environment
+Jupyter Notebook
+Google Colab
+VS Code
+System Architecture
+
+The project follows a modular architecture consisting of:
+
+Data Layer
+Raw dataset
+Data preprocessing and feature engineering
+Model Layer
+Training multiple machine learning models
+Model evaluation and comparison
+Model serialization for inference
+Backend Layer
+REST API for prediction requests
+Model loading and inference handling
+Frontend Layer
+User interface for inputting behavioral attributes
+Display of prediction results
+Machine Learning Models
+
+The following models were implemented and evaluated:
+
+Logistic Regression
+Decision Tree
+Random Forest
+Support Vector Machine (SVM)
+LSTM Neural Network
+
+These models analyze relationships between personality traits and drug usage patterns to generate predictions.
+
+Model Evaluation
+
+Model performance was evaluated using:
+
+Mean Absolute Error (MAE)
+Root Mean Squared Error (RMSE)
+R² Score
+
+These metrics provide insights into prediction accuracy and model reliability.
+
+Project Structure
+Predictive-Drug-Consumption
+│
+├── data
+│   └── drug_consumption_dataset.csv
+│
+├── notebooks
+│   └── exploratory_analysis.ipynb
+│
+├── models
+│   └── trained_models.pkl
+│
+├── backend
+│   ├── app.py
+│   ├── model_loader.py
+│   └── prediction.py
+│
+├── frontend
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── src
+│   ├── preprocessing.py
+│   ├── feature_engineering.py
+│   ├── training.py
+│   └── evaluation.py
+│
+├── requirements.txt
+└── README.md
+Applications
+Behavioral analytics
+Addiction risk assessment
+Healthcare predictive analytics
+Data-driven psychological research
